@@ -1,5 +1,12 @@
 # Change Log
 
+## [v1.4.6](https://github.com/auth0/passport-auth0/tree/v1.4.6) (2026-12-21)
+[Full Changelog](https://github.com/auth0/passport-auth0/compare/v1.4.5...v1.4.6)
+
+**Security**
+- fix(deps): bump axios to ^1.22.0 and move CI to Node 22 [\#272](https://github.com/auth0/passport-auth0/pull/272) ([arpit-jn](https://github.com/arpit-jn))
+- fix(deps): raise axios minimum to ^1.20.0 [\#264](https://github.com/auth0/passport-auth0/pull/264) ([arpit-jn](https://github.com/arpit-jn))
+
 ## [v1.4.5](https://github.com/auth0/passport-auth0/tree/v1.4.5) (2025-10-30)
 [Full Changelog](https://github.com/auth0/passport-auth0/compare/v1.4.4...v1.4.5)
 
