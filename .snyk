@@ -1,0 +1,14 @@
+# Snyk (https://snyk.io) policy file
+version: v1.25.0
+ignore:
+  SNYK-JS-AXIOS-24427179:
+    - '*':
+        reason: >-
+          Not exploitable here: GHSA-5gxj-9r28-x6r4 only affects axios's Fetch
+          adapter with attacker-controlled data: URLs. This library uses the
+          Node HTTP adapter and a configured tokenURL. No fixed axios release
+          yet (upstream fix: https://github.com/axios/axios/pull/11538).
+          Remove this ignore once axios ships the fix.
+        expires: 2027-01-20T00:00:00.000Z
+        created: 2026-12-21T00:00:00.000Z
+patch: {}
