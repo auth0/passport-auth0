@@ -47,7 +47,7 @@ jobs:
     needs: rl-scan
     uses: ./.github/workflows/npm-release.yml
     with:
-      node-version: 18
+      node-version: 22
       require-build: false
     secrets:
       npm-token: ${{ secrets.NPM_TOKEN }}
